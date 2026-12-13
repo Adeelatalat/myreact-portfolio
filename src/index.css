@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body{
+  background-color: #191f36;
+}
+
+* {
+    font-family: "Roboto", sans-serif;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
